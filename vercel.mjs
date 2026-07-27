@@ -7,6 +7,11 @@ export const config = {
     {
       source: "/datacenter-3d",
       destination: "/"
+    },
+    {
+      source:
+        "/:slug([23456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz]{6})",
+      destination: "https://dandancard-public-production.vercel.app/:slug"
     }
   ],
   headers: isPreviewDeployment

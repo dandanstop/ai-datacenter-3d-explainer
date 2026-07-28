@@ -10,8 +10,8 @@ export const config = {
     },
     {
       source:
-        "/:slug([23456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz]{6})",
-      destination: "https://dandancard-public-production.vercel.app/:slug"
+        "/card/:slug([23456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz]{6})",
+      destination: "https://dandancard-public-production.vercel.app/card/:slug"
     }
   ],
   headers: isPreviewDeployment
